@@ -142,7 +142,9 @@
           "folder": "",
           "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
           "source": "stories",
-          "category": "salgado"
+          "category": "salgado",
+          "posted": true,
+          "posted_at": "2026-12-02T07:01:58"
         },
         {
           "file": "228.mp4",
@@ -150,7 +152,9 @@
           "folder": "",
           "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
           "source": "stories",
-          "category": "salada"
+          "category": "salada",
+          "posted": true,
+          "posted_at": "2026-12-02T07:02:47"
         },
         {
           "file": "62.png",
@@ -158,9 +162,13 @@
           "folder": "",
           "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
           "source": "stories",
-          "category": "doce"
+          "category": "doce",
+          "posted": true,
+          "posted_at": "2026-12-02T07:03:09"
         }
-      ]
+      ],
+      "posted": true,
+      "posted_at": "2026-12-02T07:01:31"
     },
     {
       "date": "2026-12-03",
