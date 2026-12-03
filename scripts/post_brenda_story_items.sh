@@ -8,10 +8,13 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-while IFS=$'\t' read -r category type path; do
+while IFS=$'\t' read -r category type path folder_id; do
     # strip a trailing \r -- python on Windows writes \r\n, and bash's `read`
-    # only strips the final \n, leaving \r stuck to the last field (path)
+    # only strips the final \n, leaving \r stuck to the last field
     path="${path%$'\r'}"
+    # 4a coluna opcional (03/12/2026): pasta publica do Drive onde o video
+    # esta, pro Instagram achar o link. Vazia = Brenda - Stories (padrao).
+    folder_id="${folder_id%$'\r'}"
     # A week plan generated on one machine (e.g. local Windows, G:\...) can be
     # posted from another (e.g. GitHub Actions' Linux rclone mount) -- if the
     # stored absolute path doesn't exist here, fall back to the filename
@@ -28,7 +31,11 @@ while IFS=$'\t' read -r category type path; do
     else
         bash "$SCRIPT_DIR/post_story_video_fb.sh" "$path" </dev/null
         fname="$(basename "$path")"
-        video_url="$(python3 "$SCRIPT_DIR/resolve_drive_url.py" "$fname" </dev/null)"
+        if [ -n "$folder_id" ]; then
+            video_url="$(python3 "$SCRIPT_DIR/resolve_drive_url.py" "$fname" "$folder_id" </dev/null)"
+        else
+            video_url="$(python3 "$SCRIPT_DIR/resolve_drive_url.py" "$fname" </dev/null)"
+        fi
         bash "$SCRIPT_DIR/post_story_video_instagram.sh" "$video_url" </dev/null
     fi
 done

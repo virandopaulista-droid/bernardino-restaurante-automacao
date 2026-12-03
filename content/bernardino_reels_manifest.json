@@ -1562,7 +1562,10 @@
       "duration_seconds": 43.141995,
       "audio_mean_db": -22.3,
       "drive_folder_id": "1Q6ZiMrXOhpgt73VUwdXhJMMO8ISjepg4",
-      "locked_weekday": "quarta"
+      "locked_weekday": "quarta",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:37:11",
+      "disabled_reason": "video da dona falando do dia: vai nos stories, nao no reel (pedido do Rob 03/12/2026)"
     },
     {
       "file": "Bernardino - quinta.mp4",
@@ -1573,18 +1576,24 @@
       "duration_seconds": 35.48,
       "audio_mean_db": -30.1,
       "drive_folder_id": "1Q6ZiMrXOhpgt73VUwdXhJMMO8ISjepg4",
-      "locked_weekday": "quinta"
+      "locked_weekday": "quinta",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:37:11",
+      "disabled_reason": "video da dona falando do dia: vai nos stories, nao no reel (pedido do Rob 03/12/2026)"
     },
     {
       "file": "Bernardino - segunda.mp4",
       "type": "video",
       "folder": "Outubro 26",
-      "used": true,
-      "used_at": "2026-12-03T14:33:59",
+      "used": false,
+      "used_at": null,
       "duration_seconds": 44.28,
       "audio_mean_db": -28.8,
       "drive_folder_id": "1Q6ZiMrXOhpgt73VUwdXhJMMO8ISjepg4",
-      "locked_weekday": "segunda"
+      "locked_weekday": "segunda",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:37:11",
+      "disabled_reason": "video da dona falando do dia: vai nos stories, nao no reel (pedido do Rob 03/12/2026)"
     },
     {
       "file": "Bernardino - sexta.mp4",
@@ -1595,7 +1604,10 @@
       "duration_seconds": 56.819002,
       "audio_mean_db": -23.1,
       "drive_folder_id": "1Q6ZiMrXOhpgt73VUwdXhJMMO8ISjepg4",
-      "locked_weekday": "sexta"
+      "locked_weekday": "sexta",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:37:11",
+      "disabled_reason": "video da dona falando do dia: vai nos stories, nao no reel (pedido do Rob 03/12/2026)"
     },
     {
       "file": "Bernardino - terca.mp4",
@@ -1606,7 +1618,10 @@
       "duration_seconds": 43.513991,
       "audio_mean_db": -28.6,
       "drive_folder_id": "1Q6ZiMrXOhpgt73VUwdXhJMMO8ISjepg4",
-      "locked_weekday": "terca"
+      "locked_weekday": "terca",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:37:11",
+      "disabled_reason": "video da dona falando do dia: vai nos stories, nao no reel (pedido do Rob 03/12/2026)"
     }
   ]
 }

@@ -299,7 +299,10 @@ def handle_story(post):
     # Um item por vez, marcando cada um como publicado logo em seguida: se o
     # 2o falhar, uma nova tentativa nao republica o 1o.
     for it in pending:
-        line = f"{it.get('category', 'story')}\t{it.get('type', 'image')}\t{item_path(it, 'story')}\n"
+        # 4a coluna: pasta publica do Drive onde o Instagram busca o video
+        # (vazia = Brenda - Stories). Os videos "fala do dia" de Outubro 26
+        # (03/12/2026) ficam em Videos Tratados, fora da pasta da Brenda.
+        line = f"{it.get('category', 'story')}\t{it.get('type', 'image')}\t{item_path(it, 'story')}\t{it.get('drive_folder_id') or ''}\n"
         print(bash_stdin("post_brenda_story_items.sh", line))
         it["posted"] = True
         it["posted_at"] = datetime.datetime.now().isoformat(timespec="seconds")

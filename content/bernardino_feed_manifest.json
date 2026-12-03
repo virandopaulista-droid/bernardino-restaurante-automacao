@@ -3332,8 +3332,8 @@
       "type": "image",
       "folder": "2026/Abril 26",
       "category": "prato_salgado",
-      "used": true,
-      "used_at": "2026-12-03T14:33:59",
+      "used": false,
+      "used_at": null,
       "description": "Fatia de torta marguerita de perto"
     },
     {
@@ -3478,8 +3478,8 @@
       "type": "image",
       "folder": "2026/Abril 26",
       "category": "salada",
-      "used": true,
-      "used_at": "2026-12-03T14:33:59",
+      "used": false,
+      "used_at": null,
       "description": "Bar de saladas com feijao-fradinho, milho e folhas"
     },
     {
@@ -3738,8 +3738,8 @@
       "type": "image",
       "folder": "2026/Abril 26",
       "category": "prato_salgado",
-      "used": true,
-      "used_at": "2026-12-03T14:33:59",
+      "used": false,
+      "used_at": null,
       "description": "Cogumelos salteados e penne colorido"
     },
     {
@@ -3789,8 +3789,8 @@
       "type": "image",
       "folder": "2026/Abril 26",
       "category": "salada",
-      "used": true,
-      "used_at": "2026-12-03T14:33:59",
+      "used": false,
+      "used_at": null,
       "description": "Caponata de berinjela com pimentoes"
     },
     {
@@ -3913,8 +3913,8 @@
       "type": "image",
       "folder": "2026/Abril 26",
       "category": "ambiente",
-      "used": true,
-      "used_at": "2026-12-03T14:33:59",
+      "used": false,
+      "used_at": null,
       "description": "Salao amplo e claro do Bernardino"
     },
     {
@@ -12961,8 +12961,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "prato_salgado",
-      "used": true,
-      "used_at": "2026-12-03T14:33:59",
+      "used": false,
+      "used_at": null,
       "description": "Carne seca desfiada com abobora",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -13184,8 +13184,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "doce",
-      "used": true,
-      "used_at": "2026-12-03T14:33:59",
+      "used": false,
+      "used_at": null,
       "description": "Torta de doce de leite",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -13243,8 +13243,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "doce",
-      "used": true,
-      "used_at": "2026-12-03T14:33:59",
+      "used": false,
+      "used_at": null,
       "description": "Pave de banana com canela",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -13551,8 +13551,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "ambiente",
-      "used": true,
-      "used_at": "2026-12-03T14:33:59",
+      "used": false,
+      "used_at": null,
       "description": "Cliente montando o prato na pista quente",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -13702,8 +13702,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "prato_salgado",
-      "used": true,
-      "used_at": "2026-12-03T14:33:59",
+      "used": false,
+      "used_at": null,
       "description": "Torta salgada de espinafre com pimenta biquinho",
       "added_at": "2026-12-03T11:27:05"
     },
