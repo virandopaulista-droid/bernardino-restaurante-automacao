@@ -17,19 +17,19 @@
           "category": "salgado"
         },
         {
-          "file": "80.mp4",
-          "type": "video",
-          "folder": "",
-          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
-          "source": "stories",
+          "file": "02_segunda_salada.jpg",
+          "type": "image",
+          "folder": "../Stories novos - Nov 26",
+          "drive_folder_id": "1OSZe0wOXO5WBj4C5KZTH_rXNoTh8lIiF",
+          "source": "stories_nov26",
           "category": "salada"
         },
         {
-          "file": "64.mp4",
+          "file": "V003_segunda_doce.mp4",
           "type": "video",
-          "folder": "",
-          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
-          "source": "stories",
+          "folder": "../Stories em video - Nov 26",
+          "drive_folder_id": "1olkUbtbzfO-U4nKgIecIjb59nWnwHY8g",
+          "source": "stories_nov26",
           "category": "doce"
         }
       ]
@@ -62,19 +62,19 @@
           "category": "salgado"
         },
         {
-          "file": "102.mp4",
-          "type": "video",
-          "folder": "",
-          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
-          "source": "stories",
+          "file": "05_terca_salada.jpg",
+          "type": "image",
+          "folder": "../Stories novos - Nov 26",
+          "drive_folder_id": "1OSZe0wOXO5WBj4C5KZTH_rXNoTh8lIiF",
+          "source": "stories_nov26",
           "category": "salada"
         },
         {
-          "file": "DOCES (4).mp4",
+          "file": "V006_terca_doce.mp4",
           "type": "video",
-          "folder": "",
-          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
-          "source": "stories",
+          "folder": "../Stories em video - Nov 26",
+          "drive_folder_id": "1olkUbtbzfO-U4nKgIecIjb59nWnwHY8g",
+          "source": "stories_nov26",
           "category": "doce"
         }
       ]
@@ -119,27 +119,27 @@
       "slot": "story",
       "items": [
         {
-          "file": "QUARTA (2).mp4",
-          "type": "video",
-          "folder": "",
-          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
-          "source": "stories",
+          "file": "07_quarta_salgado.jpg",
+          "type": "image",
+          "folder": "../Stories novos - Nov 26",
+          "drive_folder_id": "1OSZe0wOXO5WBj4C5KZTH_rXNoTh8lIiF",
+          "source": "stories_nov26",
           "category": "salgado"
         },
         {
-          "file": "40.mp4",
+          "file": "V007_quarta_salada.mp4",
           "type": "video",
-          "folder": "",
-          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
-          "source": "stories",
+          "folder": "../Stories em video - Nov 26",
+          "drive_folder_id": "1olkUbtbzfO-U4nKgIecIjb59nWnwHY8g",
+          "source": "stories_nov26",
           "category": "salada"
         },
         {
-          "file": "96.mp4",
-          "type": "video",
-          "folder": "",
-          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
-          "source": "stories",
+          "file": "09_quarta_doce.jpg",
+          "type": "image",
+          "folder": "../Stories novos - Nov 26",
+          "drive_folder_id": "1OSZe0wOXO5WBj4C5KZTH_rXNoTh8lIiF",
+          "source": "stories_nov26",
           "category": "doce"
         }
       ]
@@ -150,27 +150,27 @@
       "slot": "story",
       "items": [
         {
-          "file": "24_07 (2).png",
-          "type": "image",
-          "folder": "",
-          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
-          "source": "stories",
+          "file": "V009_quinta_salgado.mp4",
+          "type": "video",
+          "folder": "../Stories em video - Nov 26",
+          "drive_folder_id": "1olkUbtbzfO-U4nKgIecIjb59nWnwHY8g",
+          "source": "stories_nov26",
           "category": "salgado"
         },
         {
-          "file": "179.mp4",
-          "type": "video",
-          "folder": "",
-          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
-          "source": "stories",
+          "file": "11_quinta_salada.jpg",
+          "type": "image",
+          "folder": "../Stories novos - Nov 26",
+          "drive_folder_id": "1OSZe0wOXO5WBj4C5KZTH_rXNoTh8lIiF",
+          "source": "stories_nov26",
           "category": "salada"
         },
         {
-          "file": "159.mp4",
+          "file": "V011_quinta_doce.mp4",
           "type": "video",
-          "folder": "",
-          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
-          "source": "stories",
+          "folder": "../Stories em video - Nov 26",
+          "drive_folder_id": "1olkUbtbzfO-U4nKgIecIjb59nWnwHY8g",
+          "source": "stories_nov26",
           "category": "doce"
         }
       ]
@@ -223,19 +223,19 @@
           "category": "salgado"
         },
         {
-          "file": "85.mp4",
+          "file": "V013_sexta_salada.mp4",
           "type": "video",
-          "folder": "",
-          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
-          "source": "stories",
+          "folder": "../Stories em video - Nov 26",
+          "drive_folder_id": "1olkUbtbzfO-U4nKgIecIjb59nWnwHY8g",
+          "source": "stories_nov26",
           "category": "salada"
         },
         {
-          "file": "23_07 (2).mp4",
-          "type": "video",
-          "folder": "",
-          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
-          "source": "stories",
+          "file": "15_sexta_doce.jpg",
+          "type": "image",
+          "folder": "../Stories novos - Nov 26",
+          "drive_folder_id": "1OSZe0wOXO5WBj4C5KZTH_rXNoTh8lIiF",
+          "source": "stories_nov26",
           "category": "doce"
         }
       ]
