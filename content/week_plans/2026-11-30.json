@@ -199,7 +199,10 @@
           "source": "stories",
           "category": "doce"
         }
-      ]
+      ],
+      "posted": true,
+      "posted_at": "2026-12-03T07:01:31",
+      "posting_error": "Falha parcial/total ao publicar -- verificar manualmente o que saiu de verdade. Erro: comando falhou (exit 1): post_brenda_story_items.sh"
     },
     {
       "date": "2026-12-03",
