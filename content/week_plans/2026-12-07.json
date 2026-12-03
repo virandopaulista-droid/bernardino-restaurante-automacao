@@ -9,6 +9,13 @@
       "slot": "story",
       "items": [
         {
+          "file": "Bernardino - segunda.mp4",
+          "type": "video",
+          "path": "G:\\Meu Drive\\Agência BEEF MTK\\Clientes\\Bernadino restaurante\\Vídeos Tratados\\Outubro 26\\Bernardino - segunda.mp4",
+          "drive_folder_id": "1Q6ZiMrXOhpgt73VUwdXhJMMO8ISjepg4",
+          "category": "fala_do_dia"
+        },
+        {
           "file": "184.mp4",
           "type": "video",
           "folder": "",
@@ -53,6 +60,13 @@
       "weekday": "terca",
       "slot": "story",
       "items": [
+        {
+          "file": "Bernardino - terca.mp4",
+          "type": "video",
+          "path": "G:\\Meu Drive\\Agência BEEF MTK\\Clientes\\Bernadino restaurante\\Vídeos Tratados\\Outubro 26\\Bernardino - terca.mp4",
+          "drive_folder_id": "1Q6ZiMrXOhpgt73VUwdXhJMMO8ISjepg4",
+          "category": "fala_do_dia"
+        },
         {
           "file": "187.mp4",
           "type": "video",
@@ -119,6 +133,13 @@
       "slot": "story",
       "items": [
         {
+          "file": "Bernardino - quarta.mp4",
+          "type": "video",
+          "path": "G:\\Meu Drive\\Agência BEEF MTK\\Clientes\\Bernadino restaurante\\Vídeos Tratados\\Outubro 26\\Bernardino - quarta.mp4",
+          "drive_folder_id": "1Q6ZiMrXOhpgt73VUwdXhJMMO8ISjepg4",
+          "category": "fala_do_dia"
+        },
+        {
           "file": "23_07.mp4",
           "type": "video",
           "folder": "",
@@ -149,6 +170,13 @@
       "weekday": "quinta",
       "slot": "story",
       "items": [
+        {
+          "file": "Bernardino - quinta.mp4",
+          "type": "video",
+          "path": "G:\\Meu Drive\\Agência BEEF MTK\\Clientes\\Bernadino restaurante\\Vídeos Tratados\\Outubro 26\\Bernardino - quinta.mp4",
+          "drive_folder_id": "1Q6ZiMrXOhpgt73VUwdXhJMMO8ISjepg4",
+          "category": "fala_do_dia"
+        },
         {
           "file": "253.mp4",
           "type": "video",
@@ -214,6 +242,13 @@
       "weekday": "sexta",
       "slot": "story",
       "items": [
+        {
+          "file": "Bernardino - sexta.mp4",
+          "type": "video",
+          "path": "G:\\Meu Drive\\Agência BEEF MTK\\Clientes\\Bernadino restaurante\\Vídeos Tratados\\Outubro 26\\Bernardino - sexta.mp4",
+          "drive_folder_id": "1Q6ZiMrXOhpgt73VUwdXhJMMO8ISjepg4",
+          "category": "fala_do_dia"
+        },
         {
           "file": "SEXTA (3).mp4",
           "type": "video",
