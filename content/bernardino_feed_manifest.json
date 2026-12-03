@@ -3651,8 +3651,8 @@
       "type": "image",
       "folder": "2026/Abril 26",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T14:37:42",
       "description": "Lombo fatiado ao molho com cebolinha"
     },
     {
@@ -3769,8 +3769,8 @@
       "type": "image",
       "folder": "2026/Abril 26",
       "category": "ambiente",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T14:37:42",
       "description": "Salao do Bernardino com mesas arrumadas"
     },
     {
@@ -3789,8 +3789,8 @@
       "type": "image",
       "folder": "2026/Abril 26",
       "category": "salada",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T14:37:42",
       "description": "Caponata de berinjela com pimentoes"
     },
     {
@@ -12672,8 +12672,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T14:37:42",
       "description": "Batata-doce assada, cenoura salteada e pure na pista quente",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -12767,8 +12767,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "salada",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T14:37:42",
       "description": "Salada de maionese com ovos cozidos",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -12951,8 +12951,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T14:37:42",
       "description": "Gratinado cremoso de batata",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -13053,8 +13053,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T14:37:42",
       "description": "Arroz cremoso sendo servido",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -13551,8 +13551,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "ambiente",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T14:37:42",
       "description": "Cliente montando o prato na pista quente",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -13607,8 +13607,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "doce",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T14:37:42",
       "description": "Mousse de limao, pave de morango e de chocolate",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -13630,8 +13630,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "doce",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T14:37:42",
       "description": "Mousse de limao, pave de morango e de chocolate",
       "added_at": "2026-12-03T11:27:05"
     },
