@@ -168,8 +168,8 @@
       "type": "image",
       "folder": "2025/Abril 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "description": "Um prato de feijão com carne em uma panela de barro, com acompanhamentos visíveis ao fundo."
     },
     {
@@ -177,8 +177,8 @@
       "type": "image",
       "folder": "2025/Abril 25",
       "category": "salada",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "description": "A foto mostra uma variedade de sushis dispostos em um prato, ao lado de saladas e vegetais."
     },
     {
@@ -186,8 +186,8 @@
       "type": "image",
       "folder": "2025/Abril 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "description": "Prato quente de gratinado com queijo, servido em uma travessa."
     },
     {
@@ -204,8 +204,8 @@
       "type": "image",
       "folder": "2025/Abril 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "description": "Arroz com pedaços de carne e cheiro verde em um recipiente de barro."
     },
     {
@@ -213,8 +213,8 @@
       "type": "image",
       "folder": "2025/Abril 25",
       "category": "salada",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "description": "Diversas saladas em recipientes brancos, incluindo tomate, grão-de-bico e cenoura ralada."
     },
     {
@@ -231,8 +231,8 @@
       "type": "image",
       "folder": "2025/Abril 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "description": "Prato de nhoque ao molho da casa, com pedaços de nhoque em molho vermelho."
     },
     {
@@ -240,8 +240,8 @@
       "type": "image",
       "folder": "2025/Abril 25",
       "category": "salada",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "description": "A foto mostra uma variedade de saladas, com destaque para uma mistura de tomate picado com cebola e cheiro-verde."
     },
     {
@@ -249,8 +249,8 @@
       "type": "image",
       "folder": "2025/Abril 25",
       "category": "doce",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "description": "Diversas sobremesas em recipientes, incluindo mousse de chocolate e frutas."
     },
     {
@@ -258,8 +258,8 @@
       "type": "image",
       "folder": "2025/Abril 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "description": "Prato quente com uma camada de queijo derretido e molho, acompanhado de outros pratos no buffet."
     },
     {
@@ -276,8 +276,8 @@
       "type": "image",
       "folder": "2025/Abril 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "description": "Prato de carne desfiada com cebolas e temperos, servido em um buffet."
     },
     {
@@ -285,8 +285,8 @@
       "type": "image",
       "folder": "2025/Abril 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "description": "Buffet com diversos pratos quentes e acompanhamentos."
     },
     {
@@ -294,8 +294,8 @@
       "type": "image",
       "folder": "2025/Abril 25",
       "category": "doce",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "description": "Diversas sobremesas dispostas em recipientes, incluindo doces cremosos e frutas."
     },
     {
@@ -312,8 +312,8 @@
       "type": "image",
       "folder": "2025/Abril 25",
       "category": "doce",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "description": "Uma funcionária segura duas sobremesas em potes, uma de chocolate e outra de frutas vermelhas."
     },
     {
@@ -321,8 +321,8 @@
       "type": "image",
       "folder": "2025/Abril 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "description": "Um prato com carne gratinada e nhoque em molho de tomate."
     },
     {
@@ -473,8 +473,8 @@
       "type": "image",
       "folder": "2025/Abril 25",
       "category": "doce",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "description": "Diversas sobremesas expostas, incluindo tortas e frutas."
     },
     {
@@ -747,32 +747,32 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7851_SnapseedCopy.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7856_SnapseedCopy.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7855_SnapseedCopy.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7853_SnapseedCopy.jpg",
@@ -787,112 +787,112 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7848.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7859_SnapseedCopy.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7857_SnapseedCopy.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7858_SnapseedCopy.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7860_SnapseedCopy.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7861_SnapseedCopy.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7862_SnapseedCopy.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7864_SnapseedCopy.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7867_SnapseedCopy.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7863_SnapseedCopy.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7870_SnapseedCopy.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7868_SnapseedCopy.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7866_SnapseedCopy.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7872_SnapseedCopy.jpg",
@@ -907,24 +907,24 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7879.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7881.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7901.jpg",
@@ -939,48 +939,48 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "salada",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7886.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7913.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "salada",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7888.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7884.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7904.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7909.jpg",
@@ -995,72 +995,72 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "salada",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7921.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7916.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "salada",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7918.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "salada",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_7917.jpg",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "salada",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8495.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8497.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8498.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8500.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8501.JPG",
@@ -1075,24 +1075,24 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8505.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8503.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8504.JPG",
@@ -1107,8 +1107,8 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8508.JPG",
@@ -1123,32 +1123,32 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8512.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8511.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8509.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8510.JPG",
@@ -1163,56 +1163,56 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8515.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8513.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8517.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8516.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8519.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8520.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8521.JPG",
@@ -1227,64 +1227,64 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8522.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8523.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8525.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8524.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8532.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "outro",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8530.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8527.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8526.JPG",
@@ -1307,24 +1307,24 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8533.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8529.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T11:27:05",
       "needs_review": true
     },
     {
@@ -1332,32 +1332,32 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8531.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8536.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_8537.JPG",
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "outro",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_9181.HEIC",
@@ -1724,8 +1724,8 @@
       "type": "image",
       "folder": "2025/Novembro 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_9189.HEIC",
@@ -1762,8 +1762,8 @@
       "type": "image",
       "folder": "2025/Novembro 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_9180.HEIC",
@@ -1831,8 +1831,8 @@
       "type": "image",
       "folder": "2025/Novembro 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_9106.HEIC",
@@ -1957,8 +1957,8 @@
       "type": "image",
       "folder": "2025/Novembro 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_9116.HEIC",
@@ -2151,8 +2151,8 @@
       "type": "image",
       "folder": "2025/Novembro 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_9117.HEIC",
@@ -2169,8 +2169,8 @@
       "type": "image",
       "folder": "2025/Novembro 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_9191.HEIC",
@@ -2345,16 +2345,16 @@
       "type": "image",
       "folder": "2025/Novembro 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_9241.JPG",
       "type": "image",
       "folder": "2025/Novembro 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_9197.HEIC",
@@ -2371,8 +2371,8 @@
       "type": "image",
       "folder": "2025/Novembro 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_9186.HEIC",
@@ -2409,8 +2409,8 @@
       "type": "image",
       "folder": "2025/Novembro 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_9078.HEIC",
@@ -2545,8 +2545,8 @@
       "type": "image",
       "folder": "2025/Novembro 25",
       "category": "salada",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_9169.JPG",
@@ -2851,8 +2851,8 @@
       "type": "image",
       "folder": "2025/Dezembro 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_2039.HEIC",
@@ -2929,8 +2929,8 @@
       "type": "image",
       "folder": "2025/Dezembro 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_2053.HEIC",
@@ -2987,16 +2987,16 @@
       "type": "image",
       "folder": "2025/Dezembro 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_2106.JPG",
       "type": "image",
       "folder": "2025/Dezembro 25",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_2044.HEIC",
@@ -3225,8 +3225,7 @@
       "category": "prato_salgado",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Dobradinha sendo servida na concha"
     },
     {
       "file": "IMG_0436.HEIC",
@@ -3236,7 +3235,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0434.HEIC",
@@ -3246,7 +3246,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0432.HEIC",
@@ -3255,8 +3256,7 @@
       "category": "prato_salgado",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Dobradinha com feijao branco na panela de barro"
     },
     {
       "file": "IMG_0338.HEIC",
@@ -3265,8 +3265,7 @@
       "category": "doce",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Bolo de chocolate com quindim e coco"
     },
     {
       "file": "IMG_0488.HEIC",
@@ -3276,7 +3275,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0367.HEIC",
@@ -3285,8 +3285,7 @@
       "category": "doce",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Torta com merengue tostado"
     },
     {
       "file": "IMG_0393.HEIC",
@@ -3295,8 +3294,7 @@
       "category": "prato_salgado",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Torta de legumes fatiada e penne"
     },
     {
       "file": "IMG_0375.HEIC",
@@ -3306,7 +3304,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0490.HEIC",
@@ -3316,7 +3315,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0371.HEIC",
@@ -3325,8 +3325,7 @@
       "category": "doce",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Mesa de sobremesas com merengue e amendoas"
     },
     {
       "file": "IMG_0487.HEIC",
@@ -3335,8 +3334,7 @@
       "category": "prato_salgado",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Fatia de torta marguerita de perto"
     },
     {
       "file": "IMG_0368.HEIC",
@@ -3346,7 +3344,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0410.HEIC",
@@ -3355,8 +3354,7 @@
       "category": "ambiente",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel (devolvida ao estoque por engano em 10/11 e excluida de novo)"
+      "description": "Salao do Bernardino"
     },
     {
       "file": "IMG_0381.HEIC",
@@ -3365,8 +3363,7 @@
       "category": "prato_salgado",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Barquetes de patê no bar frio"
     },
     {
       "file": "IMG_0492.HEIC",
@@ -3376,7 +3373,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0412.HEIC",
@@ -3386,7 +3384,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0491.HEIC",
@@ -3396,7 +3395,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0372.HEIC",
@@ -3406,7 +3406,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0489.HEIC",
@@ -3416,7 +3417,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0411.HEIC",
@@ -3426,7 +3428,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0342.HEIC",
@@ -3436,7 +3439,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0482.JPG",
@@ -3444,7 +3448,8 @@
       "folder": "2026/Abril 26",
       "category": "prato_salgado",
       "used": false,
-      "used_at": null
+      "used_at": null,
+      "description": "Fatia de torta marguerita com queijo puxando"
     },
     {
       "file": "IMG_0339.HEIC",
@@ -3454,7 +3459,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0382.HEIC",
@@ -3464,7 +3470,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0447.HEIC",
@@ -3473,8 +3480,7 @@
       "category": "salada",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Bar de saladas com feijao-fradinho, milho e folhas"
     },
     {
       "file": "IMG_0341.HEIC",
@@ -3484,7 +3490,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0483.JPG",
@@ -3492,7 +3499,10 @@
       "folder": "2026/Abril 26",
       "category": "prato_salgado",
       "used": false,
-      "used_at": null
+      "used_at": null,
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)"
     },
     {
       "file": "IMG_0374.HEIC",
@@ -3501,8 +3511,7 @@
       "category": "doce",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Mesa de sobremesas com bolo, pudins e paves"
     },
     {
       "file": "IMG_0340.HEIC",
@@ -3512,7 +3521,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0378.HEIC",
@@ -3522,7 +3532,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0484.JPG",
@@ -3530,7 +3541,10 @@
       "folder": "2026/Abril 26",
       "category": "prato_salgado",
       "used": true,
-      "used_at": "2026-11-16T15:00:51"
+      "used_at": "2026-11-16T15:00:51",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)"
     },
     {
       "file": "IMG_0376.HEIC",
@@ -3540,7 +3554,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0377.HEIC",
@@ -3549,8 +3564,7 @@
       "category": "doce",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Potinhos de mousse de chocolate com granulado"
     },
     {
       "file": "IMG_0366.HEIC",
@@ -3560,7 +3574,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0385.HEIC",
@@ -3569,8 +3584,7 @@
       "category": "prato_salgado",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Barquetes de patê e bar de saladas"
     },
     {
       "file": "IMG_0386.HEIC",
@@ -3580,7 +3594,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0418.HEIC",
@@ -3590,7 +3605,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0379.HEIC",
@@ -3599,8 +3615,7 @@
       "category": "prato_salgado",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Bistecas grelhadas na travessa de barro"
     },
     {
       "file": "IMG_0396.HEIC",
@@ -3609,8 +3624,7 @@
       "category": "prato_salgado",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Frango ao molho e file de frango grelhado"
     },
     {
       "file": "IMG_0365.HEIC",
@@ -3619,8 +3633,7 @@
       "category": "doce",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Pave de chocolate e torta com amendoas"
     },
     {
       "file": "IMG_0401.HEIC",
@@ -3630,7 +3643,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0400.HEIC",
@@ -3639,8 +3653,7 @@
       "category": "prato_salgado",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Lombo fatiado ao molho com cebolinha"
     },
     {
       "file": "IMG_0397.HEIC",
@@ -3649,8 +3662,7 @@
       "category": "prato_salgado",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "File de frango grelhado e frango empanado"
     },
     {
       "file": "IMG_0387.HEIC",
@@ -3659,8 +3671,7 @@
       "category": "prato_salgado",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Coracao de frango na brasa"
     },
     {
       "file": "IMG_0391.HEIC",
@@ -3669,8 +3680,7 @@
       "category": "prato_salgado",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Arroz com cebola frita e cheiro-verde na panela de barro"
     },
     {
       "file": "IMG_0464.JPG",
@@ -3678,7 +3688,8 @@
       "folder": "2026/Abril 26",
       "category": "doce",
       "used": false,
-      "used_at": null
+      "used_at": null,
+      "description": "Fatia de bolo de chocolate com quindim"
     },
     {
       "file": "IMG_0466.JPG",
@@ -3686,7 +3697,10 @@
       "folder": "2026/Abril 26",
       "category": "doce",
       "used": false,
-      "used_at": null
+      "used_at": null,
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)"
     },
     {
       "file": "IMG_0349.HEIC",
@@ -3695,8 +3709,7 @@
       "category": "prato_salgado",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Carne ao molho e bife acebolado"
     },
     {
       "file": "IMG_0465.JPG",
@@ -3704,7 +3717,10 @@
       "folder": "2026/Abril 26",
       "category": "doce",
       "used": false,
-      "used_at": null
+      "used_at": null,
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)"
     },
     {
       "file": "IMG_0380.HEIC",
@@ -3714,7 +3730,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0354.HEIC",
@@ -3723,8 +3740,7 @@
       "category": "prato_salgado",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Cogumelos salteados e penne colorido"
     },
     {
       "file": "IMG_0479.HEIC",
@@ -3734,7 +3750,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0350.HEIC",
@@ -3744,7 +3761,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0417.HEIC",
@@ -3753,8 +3771,7 @@
       "category": "ambiente",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Salao do Bernardino com mesas arrumadas"
     },
     {
       "file": "IMG_0392.HEIC",
@@ -3764,17 +3781,17 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0328.HEIC",
       "type": "image",
       "folder": "2026/Abril 26",
-      "category": "prato_salgado",
+      "category": "salada",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Caponata de berinjela com pimentoes"
     },
     {
       "file": "IMG_0355.HEIC",
@@ -3784,7 +3801,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0476.HEIC",
@@ -3793,8 +3811,7 @@
       "category": "prato_salgado",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Torta marguerita com tomate e manjericao"
     },
     {
       "file": "IMG_0329.HEIC",
@@ -3804,7 +3821,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0480.JPG",
@@ -3812,7 +3830,8 @@
       "folder": "2026/Abril 26",
       "category": "prato_salgado",
       "used": false,
-      "used_at": null
+      "used_at": null,
+      "description": "Torta marguerita sendo servida"
     },
     {
       "file": "IMG_0477.HEIC",
@@ -3822,7 +3841,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0478.HEIC",
@@ -3832,7 +3852,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0324.HEIC",
@@ -3842,7 +3863,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0323.HEIC",
@@ -3851,8 +3873,7 @@
       "category": "salada",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Salada de feijao-fradinho e milho"
     },
     {
       "file": "IMG_0325.HEIC",
@@ -3862,7 +3883,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0426.HEIC",
@@ -3872,7 +3894,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0425.HEIC",
@@ -3882,7 +3905,8 @@
       "used": false,
       "used_at": null,
       "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "disabled_reason": "foto quase igual a outra da mesma sequencia (revisao 03/12/2026)",
+      "disabled_at": "2026-12-03T11:27:05"
     },
     {
       "file": "IMG_0424.HEIC",
@@ -3891,8 +3915,7 @@
       "category": "ambiente",
       "used": false,
       "used_at": null,
-      "disabled": true,
-      "disabled_reason": "converted_path aponta para maquina local desativada (Robso/cloude-bernardino), nao existe em lugar nenhum acessivel"
+      "description": "Salao amplo e claro do Bernardino"
     },
     {
       "file": "4AEB9013-E6AF-4E5E-9776-9640BA59EC0B.jpg",
@@ -12207,6 +12230,1704 @@
       "used_at": null,
       "disabled": true,
       "disabled_reason": "subpasta Marcos (Stories Reels) e estruturalmente inacessivel via rclone neste pipeline (falha real e consistente em dezenas de arquivos), mesmo os arquivos existindo no Drive"
+    },
+    {
+      "file": "IMG_7266.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Pista quente com carnes assadas, frango e farofa nas travessas de barro",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7267.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Pista quente com carnes assadas, frango e farofa nas travessas de barro",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7266.HEIC)"
+    },
+    {
+      "file": "IMG_7268.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Pista quente com carnes assadas, frango e farofa nas travessas de barro",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7266.HEIC)"
+    },
+    {
+      "file": "IMG_7269.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Pista quente com carnes assadas, frango e farofa nas travessas de barro",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7266.HEIC)"
+    },
+    {
+      "file": "IMG_7275.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Bifes ao molho com salsinha picada",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7276.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Bifes ao molho com salsinha picada",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7275.HEIC)"
+    },
+    {
+      "file": "IMG_7277.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Carne assada fatiada na travessa de barro",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7278.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Carne assada fatiada na travessa de barro",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7277.HEIC)"
+    },
+    {
+      "file": "IMG_7279.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Carne assada fatiada na travessa de barro",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7277.HEIC)"
+    },
+    {
+      "file": "IMG_7280.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Carne assada fatiada na travessa de barro",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7277.HEIC)"
+    },
+    {
+      "file": "IMG_7281.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Gratinados dourados e pure na pista quente",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7282.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Gratinados dourados e pure na pista quente",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7281.HEIC)"
+    },
+    {
+      "file": "IMG_7286.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Rabada com agriao ao lado da polenta cremosa",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7287.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Rabada com agriao ao lado da polenta cremosa",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7286.HEIC)"
+    },
+    {
+      "file": "IMG_7288.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Rabada com agriao ao lado da polenta cremosa",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7286.HEIC)"
+    },
+    {
+      "file": "IMG_7289.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Rabada com agriao ao lado da polenta cremosa",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7286.HEIC)"
+    },
+    {
+      "file": "IMG_7290.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Rabada com agriao ao lado da polenta cremosa",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7291.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Rabada com agriao ao lado da polenta cremosa",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7286.HEIC)"
+    },
+    {
+      "file": "IMG_7292.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Polenta cremosa com milho na pista quente",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7293.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Carne ao molho de tomate com cheiro-verde",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7294.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Carne ao molho de tomate com cheiro-verde",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7293.HEIC)"
+    },
+    {
+      "file": "IMG_7295.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Salmao assado ao molho com cheiro-verde",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7296.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Salmao assado ao molho com cheiro-verde",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7295.HEIC)"
+    },
+    {
+      "file": "IMG_7297.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Gratinado de batata com queijo dourado",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7298.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Lasanha gratinada com queijo dourado",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7299.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Lasanha gratinada com queijo dourado",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7298.HEIC)"
+    },
+    {
+      "file": "IMG_7302.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Cenoura salteada com salsinha e pure de batata",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7303.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Cenoura salteada com salsinha e pure de batata",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7302.HEIC)"
+    },
+    {
+      "file": "IMG_7304.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Cenoura salteada com salsinha e pure de batata",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7302.HEIC)"
+    },
+    {
+      "file": "IMG_7305.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Fileira de gratinados, pure e cenoura na pista quente",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7306.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Fileira de gratinados, pure e cenoura na pista quente",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7305.HEIC)"
+    },
+    {
+      "file": "IMG_7307.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Fileira de gratinados, pure e cenoura na pista quente",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7305.HEIC)"
+    },
+    {
+      "file": "IMG_7310.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Arroz cremoso com salsinha na panela de barro",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7311.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Arroz cremoso com salsinha na panela de barro",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7310.HEIC)"
+    },
+    {
+      "file": "IMG_7312.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Arroz cremoso com salsinha na panela de barro",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7310.HEIC)"
+    },
+    {
+      "file": "IMG_7313.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Batata-doce assada, cenoura salteada e pure na pista quente",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7314.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Batata-doce assada, cenoura salteada e pure na pista quente",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7313.HEIC)"
+    },
+    {
+      "file": "IMG_7316.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Batata-doce assada, cenoura salteada e pure na pista quente",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7317.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Batata-doce assada, cenoura salteada e pure na pista quente",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7313.HEIC)"
+    },
+    {
+      "file": "IMG_7318.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Batata-doce assada, cenoura salteada e pure na pista quente",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7313.HEIC)"
+    },
+    {
+      "file": "IMG_7319.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "salada",
+      "used": false,
+      "used_at": null,
+      "description": "Tabule com pepino, tomate e cheiro-verde",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7320.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "salada",
+      "used": false,
+      "used_at": null,
+      "description": "Tabule com pepino, tomate e cheiro-verde",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7319.HEIC)"
+    },
+    {
+      "file": "IMG_7321.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Cuscuz paulista enformado no bar de saladas",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7322.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Cuscuz paulista enformado no bar de saladas",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7321.HEIC)"
+    },
+    {
+      "file": "IMG_7323.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Cuscuz paulista enformado no bar de saladas",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7321.HEIC)"
+    },
+    {
+      "file": "IMG_7325.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "salada",
+      "used": false,
+      "used_at": null,
+      "description": "Salada de maionese com ovos cozidos",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7326.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "salada",
+      "used": false,
+      "used_at": null,
+      "description": "Salada de maionese com ovos cozidos",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7325.HEIC)"
+    },
+    {
+      "file": "IMG_7328.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Frutas frescas: manga, kiwi, morango e abacaxi",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7332.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "salada",
+      "used": false,
+      "used_at": null,
+      "description": "Alface crespa fresquinha no bar de saladas",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7333.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "salada",
+      "used": false,
+      "used_at": null,
+      "description": "Alface crespa fresquinha no bar de saladas",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7332.HEIC)"
+    },
+    {
+      "file": "IMG_7334.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "salada",
+      "used": false,
+      "used_at": null,
+      "description": "Bar de saladas com tabule, vinagrete, beterraba e molhos",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7335.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "salada",
+      "used": false,
+      "used_at": null,
+      "description": "Bar de saladas com tabule, vinagrete, beterraba e molhos",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7334.HEIC)"
+    },
+    {
+      "file": "IMG_7337.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "salada",
+      "used": false,
+      "used_at": null,
+      "description": "Bar de saladas com tabule, vinagrete, beterraba e molhos",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7338.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "salada",
+      "used": false,
+      "used_at": null,
+      "description": "Bar de saladas com tabule, vinagrete, beterraba e molhos",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7334.HEIC)"
+    },
+    {
+      "file": "IMG_7340.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Pasteis sequinhos na pista quente",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7341.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Pasteis sequinhos na pista quente",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7340.HEIC)"
+    },
+    {
+      "file": "IMG_7344.JPG",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Lasanha sendo servida com queijo puxando",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7346.JPG)"
+    },
+    {
+      "file": "IMG_7346.JPG",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Lasanha sendo servida com queijo puxando",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7347.JPG",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Lasanha sendo servida com queijo puxando",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7346.JPG)"
+    },
+    {
+      "file": "IMG_7348.JPG",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Lasanha sendo servida com queijo puxando",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7346.JPG)"
+    },
+    {
+      "file": "IMG_7349.JPG",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Lasanha sendo servida com queijo puxando",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7351.JPG",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Gratinado cremoso de batata",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7354.JPG",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Carne seca desfiada com abobora",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7356.JPG",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Carne seca desfiada com abobora",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7354.JPG)"
+    },
+    {
+      "file": "IMG_7357.JPG",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Carne seca desfiada com abobora",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7359.JPG",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Salmao grelhado com cheiro-verde",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7360.JPG",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Salmao grelhado com cheiro-verde",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7359.JPG)"
+    },
+    {
+      "file": "IMG_7361.JPG",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Salmao grelhado com cheiro-verde",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7359.JPG)"
+    },
+    {
+      "file": "IMG_7363.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Salmao grelhado com cheiro-verde",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7364.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Salmao grelhado com cheiro-verde",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7359.JPG)"
+    },
+    {
+      "file": "IMG_7368.JPG",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Arroz cremoso sendo servido",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7369.JPG",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Arroz cremoso sendo servido",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7368.JPG)"
+    },
+    {
+      "file": "IMG_7375.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Bolo de chocolate com borda de quindim e coco",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7376.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Bolo de chocolate com borda de quindim e coco",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7375.HEIC)"
+    },
+    {
+      "file": "IMG_7377.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Bolo de chocolate com borda de quindim e coco",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7375.HEIC)"
+    },
+    {
+      "file": "IMG_7380.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Pave de morango com chantilly e hortela",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7381.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Pave de morango com chantilly e hortela",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7380.HEIC)"
+    },
+    {
+      "file": "IMG_7382.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Pave de morango com chantilly e hortela",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7380.HEIC)"
+    },
+    {
+      "file": "IMG_7383.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Pave com lascas de amendoa",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7384.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Pave com lascas de amendoa",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7383.HEIC)"
+    },
+    {
+      "file": "IMG_7385.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Pave com lascas de amendoa",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7383.HEIC)"
+    },
+    {
+      "file": "IMG_7386.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Torta de doce de leite",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7387.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Torta de doce de leite",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7386.HEIC)"
+    },
+    {
+      "file": "IMG_7388.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Pave de uva verde com chocolate",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7389.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Pave de uva verde com chocolate",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7388.HEIC)"
+    },
+    {
+      "file": "IMG_7390.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Pave de uva verde com chocolate",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7388.HEIC)"
+    },
+    {
+      "file": "IMG_7391.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Pave de banana com canela",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7392.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Pave de banana com canela",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7391.HEIC)"
+    },
+    {
+      "file": "IMG_7393.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Pave de banana com canela",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7391.HEIC)"
+    },
+    {
+      "file": "IMG_7394.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Pave de banana com canela",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7400.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Torta de doce de leite com cobertura de bicos",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7401.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Torta de doce de leite com cobertura de bicos",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7400.HEIC)"
+    },
+    {
+      "file": "IMG_7402.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Mesa de sobremesas com pave de uva, banana e doce de leite",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7403.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Mesa de sobremesas com pave de uva, banana e doce de leite",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7402.HEIC)"
+    },
+    {
+      "file": "IMG_7404.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Mesa de sobremesas com pave de uva, banana e doce de leite",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7402.HEIC)"
+    },
+    {
+      "file": "IMG_7405.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Mesa de sobremesas com pave de uva, banana e doce de leite",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7402.HEIC)"
+    },
+    {
+      "file": "IMG_7406.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Mesa de sobremesas com pave de uva, banana e doce de leite",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7402.HEIC)"
+    },
+    {
+      "file": "IMG_7407.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Mesa de sobremesas com pave de uva, banana e doce de leite",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7408.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Mesa de sobremesas com pave de uva, banana e doce de leite",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7402.HEIC)"
+    },
+    {
+      "file": "IMG_7409.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Torta de morango com suspiro",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7410.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Torta de morango com suspiro",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7409.HEIC)"
+    },
+    {
+      "file": "IMG_7415.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "ambiente",
+      "used": false,
+      "used_at": null,
+      "description": "Ilha de sobremesas com a lousa Felicidade do Bernardino",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7416.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "ambiente",
+      "used": false,
+      "used_at": null,
+      "description": "Ilha de sobremesas com a lousa Felicidade do Bernardino",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7415.HEIC)"
+    },
+    {
+      "file": "IMG_7417.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "ambiente",
+      "used": false,
+      "used_at": null,
+      "description": "Ilha de sobremesas com a lousa Felicidade do Bernardino",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7418.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "ambiente",
+      "used": false,
+      "used_at": null,
+      "description": "Ilha de sobremesas com a lousa Felicidade do Bernardino",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7415.HEIC)"
+    },
+    {
+      "file": "IMG_7419.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "ambiente",
+      "used": false,
+      "used_at": null,
+      "description": "Ilha de sobremesas com a lousa Felicidade do Bernardino",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7415.HEIC)"
+    },
+    {
+      "file": "IMG_7420.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "ambiente",
+      "used": false,
+      "used_at": null,
+      "description": "Ilha de sobremesas com a lousa Felicidade do Bernardino",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7415.HEIC)"
+    },
+    {
+      "file": "IMG_7422.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Queijo coalho grelhado na travessa de barro",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7423.HEIC)"
+    },
+    {
+      "file": "IMG_7423.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Queijo coalho grelhado na travessa de barro",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7424.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Queijo coalho grelhado na travessa de barro",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7423.HEIC)"
+    },
+    {
+      "file": "IMG_7427.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Pista quente com carnes, farofa e pegadores",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7428.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Pista quente com carnes, farofa e pegadores",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7427.HEIC)"
+    },
+    {
+      "file": "IMG_7429.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "ambiente",
+      "used": false,
+      "used_at": null,
+      "description": "Cliente montando o prato na pista quente",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7430.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "ambiente",
+      "used": false,
+      "used_at": null,
+      "description": "Cliente montando o prato na pista quente",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7429.HEIC)"
+    },
+    {
+      "file": "IMG_7432.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Sobremesas: pave de uva, doce de leite e amendoas",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7433.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Sobremesas: pave de uva, doce de leite e amendoas",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7434.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Sobremesas: pave de uva, doce de leite e amendoas",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7432.HEIC)"
+    },
+    {
+      "file": "IMG_7435.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Mousse de limao, pave de morango e de chocolate",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7436.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Mousse de limao, pave de morango e de chocolate",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7435.HEIC)"
+    },
+    {
+      "file": "IMG_7437.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Mousse de limao, pave de morango e de chocolate",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7438.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Bolo de chocolate com quindim na mesa de sobremesas",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7441.HEIC)"
+    },
+    {
+      "file": "IMG_7439.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Bolo de chocolate com quindim na mesa de sobremesas",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7441.HEIC)"
+    },
+    {
+      "file": "IMG_7441.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Bolo de chocolate com quindim na mesa de sobremesas",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7442.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Bolo de chocolate com quindim na mesa de sobremesas",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7441.HEIC)"
+    },
+    {
+      "file": "IMG_7443.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Bolo de chocolate com quindim na mesa de sobremesas",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7441.HEIC)"
+    },
+    {
+      "file": "IMG_7445.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Torta salgada de espinafre com pimenta biquinho",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7446.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Torta salgada de espinafre com pimenta biquinho",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7445.HEIC)"
+    },
+    {
+      "file": "IMG_7447.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Torta salgada de espinafre com pimenta biquinho",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7445.HEIC)"
+    },
+    {
+      "file": "IMG_7448.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Torta salgada de espinafre com pimenta biquinho",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7445.HEIC)"
+    },
+    {
+      "file": "IMG_7449.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Torta salgada de espinafre com pimenta biquinho",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7445.HEIC)"
+    },
+    {
+      "file": "IMG_7456.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Torta salgada de espinafre com pimenta biquinho",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7457.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Torta salgada de espinafre com pimenta biquinho",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7445.HEIC)"
+    },
+    {
+      "file": "IMG_7458.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Torta salgada de espinafre com pimenta biquinho",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7445.HEIC)"
+    },
+    {
+      "file": "IMG_7459.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Torta salgada de espinafre com pimenta biquinho",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7445.HEIC)"
+    },
+    {
+      "file": "IMG_7460.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Torta salgada de espinafre com pimenta biquinho",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7445.HEIC)"
+    },
+    {
+      "file": "IMG_7461.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Torta salgada de espinafre com pimenta biquinho",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7462.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Torta salgada de espinafre com pimenta biquinho",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7445.HEIC)"
+    },
+    {
+      "file": "IMG_7463.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "prato_salgado",
+      "used": false,
+      "used_at": null,
+      "description": "Torta salgada de espinafre com pimenta biquinho",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7445.HEIC)"
+    },
+    {
+      "file": "IMG_7468.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Bolo de chocolate com quindim cortado",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7469.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Bolo de chocolate com quindim cortado",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7468.HEIC)"
+    },
+    {
+      "file": "IMG_7470.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Bolo de chocolate com quindim cortado",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7468.HEIC)"
+    },
+    {
+      "file": "IMG_7471.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Bolo de chocolate com quindim cortado",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7468.HEIC)"
+    },
+    {
+      "file": "IMG_7472.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Bolo de chocolate com quindim cortado",
+      "added_at": "2026-12-03T11:27:05"
+    },
+    {
+      "file": "IMG_7473.HEIC",
+      "type": "image",
+      "folder": "2026/Outubro 26",
+      "category": "doce",
+      "used": false,
+      "used_at": null,
+      "description": "Bolo de chocolate com quindim cortado",
+      "added_at": "2026-12-03T11:27:05",
+      "disabled": true,
+      "disabled_at": "2026-12-03T11:27:05",
+      "disabled_reason": "foto quase igual (mesma sequencia de IMG_7468.HEIC)"
     }
   ]
 }
