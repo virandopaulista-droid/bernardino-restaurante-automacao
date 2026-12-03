@@ -1527,8 +1527,8 @@
       "file": "Bernardino - edit buffet.mp4",
       "type": "video",
       "folder": "Outubro 26",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-03T14:37:42",
       "duration_seconds": 16.207007,
       "audio_mean_db": -14.1,
       "drive_folder_id": "1Q6ZiMrXOhpgt73VUwdXhJMMO8ISjepg4"
