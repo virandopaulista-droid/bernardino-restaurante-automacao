@@ -915,8 +915,8 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": true,
-      "used_at": "2026-12-03T14:20:50"
+      "used": false,
+      "used_at": null
     },
     {
       "file": "IMG_7881.jpg",
@@ -995,8 +995,8 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "salada",
-      "used": true,
-      "used_at": "2026-12-03T14:20:50"
+      "used": false,
+      "used_at": null
     },
     {
       "file": "IMG_7921.jpg",
@@ -1027,8 +1027,8 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "salada",
-      "used": true,
-      "used_at": "2026-12-03T14:20:50"
+      "used": false,
+      "used_at": null
     },
     {
       "file": "IMG_8495.JPG",
@@ -1123,8 +1123,8 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": true,
-      "used_at": "2026-12-03T14:20:50"
+      "used": false,
+      "used_at": null
     },
     {
       "file": "IMG_8512.JPG",
@@ -1139,8 +1139,8 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": true,
-      "used_at": "2026-12-03T14:20:50"
+      "used": false,
+      "used_at": null
     },
     {
       "file": "IMG_8509.JPG",
@@ -1259,8 +1259,8 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": true,
-      "used_at": "2026-12-03T14:20:50"
+      "used": false,
+      "used_at": null
     },
     {
       "file": "IMG_8532.JPG",
@@ -1283,8 +1283,8 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "doce",
-      "used": true,
-      "used_at": "2026-12-03T14:20:50"
+      "used": false,
+      "used_at": null
     },
     {
       "file": "IMG_8526.JPG",
@@ -1332,8 +1332,8 @@
       "type": "image",
       "folder": "2025/Agosto 25",
       "category": "prato_salgado",
-      "used": true,
-      "used_at": "2026-12-03T14:20:50"
+      "used": false,
+      "used_at": null
     },
     {
       "file": "IMG_8531.JPG",
@@ -1724,8 +1724,8 @@
       "type": "image",
       "folder": "2025/Novembro 25",
       "category": "prato_salgado",
-      "used": true,
-      "used_at": "2026-12-03T14:20:50"
+      "used": false,
+      "used_at": null
     },
     {
       "file": "IMG_9189.HEIC",
@@ -2371,8 +2371,8 @@
       "type": "image",
       "folder": "2025/Novembro 25",
       "category": "prato_salgado",
-      "used": true,
-      "used_at": "2026-12-03T14:20:50"
+      "used": false,
+      "used_at": null
     },
     {
       "file": "IMG_9186.HEIC",
