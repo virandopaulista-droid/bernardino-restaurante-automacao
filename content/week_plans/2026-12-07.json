@@ -207,7 +207,9 @@
           "type": "video",
           "path": "G:\\Meu Drive\\Agência BEEF MTK\\Clientes\\Bernadino restaurante\\Vídeos Tratados\\Outubro 26\\Bernardino - quinta.mp4",
           "drive_folder_id": "1Q6ZiMrXOhpgt73VUwdXhJMMO8ISjepg4",
-          "category": "fala_do_dia"
+          "category": "fala_do_dia",
+          "posted": true,
+          "posted_at": "2026-12-10T07:02:28"
         },
         {
           "file": "253.mp4",
@@ -215,7 +217,9 @@
           "folder": "",
           "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
           "source": "stories",
-          "category": "salgado"
+          "category": "salgado",
+          "posted": true,
+          "posted_at": "2026-12-10T07:03:40"
         },
         {
           "file": "132.mp4",
@@ -223,7 +227,9 @@
           "folder": "",
           "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
           "source": "stories",
-          "category": "salada"
+          "category": "salada",
+          "posted": true,
+          "posted_at": "2026-12-10T07:04:28"
         },
         {
           "file": "68.png",
@@ -231,9 +237,13 @@
           "folder": "",
           "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
           "source": "stories",
-          "category": "doce"
+          "category": "doce",
+          "posted": true,
+          "posted_at": "2026-12-10T07:04:51"
         }
-      ]
+      ],
+      "posted": true,
+      "posted_at": "2026-12-10T07:01:34"
     },
     {
       "date": "2026-12-10",
