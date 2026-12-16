@@ -239,7 +239,8 @@
           "source": "stories",
           "category": "doce"
         }
-      ]
+      ],
+      "skipped": true
     }
   ]
 }
