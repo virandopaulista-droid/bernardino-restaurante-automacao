@@ -1,0 +1,244 @@
+{
+  "week_start": "2026-12-21",
+  "status": "pending_approval",
+  "generated_at": "2026-12-16T18:15:23",
+  "posts": [
+    {
+      "date": "2026-12-21",
+      "weekday": "segunda",
+      "slot": "story",
+      "items": [
+        {
+          "file": "39.mp4",
+          "type": "video",
+          "folder": "",
+          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
+          "source": "stories",
+          "category": "salgado"
+        },
+        {
+          "file": "223.mp4",
+          "type": "video",
+          "folder": "",
+          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
+          "source": "stories",
+          "category": "salada"
+        },
+        {
+          "file": "106.mp4",
+          "type": "video",
+          "folder": "",
+          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
+          "source": "stories",
+          "category": "doce"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "weekday": "segunda",
+      "slot": "reel",
+      "items": [
+        {
+          "file": "Bernardino - edit quiche.mp4",
+          "folder": "Outubro 26",
+          "drive_folder_id": "1Q6ZiMrXOhpgt73VUwdXhJMMO8ISjepg4"
+        }
+      ],
+      "caption_text": "Sabor que não erra, direto da nossa pista pro seu prato. Bora matar essa vontade?\n\n📍 Rua Bernardino de Campos, 201 — Brooklin/Campo Belo, SP\n⏰ Segunda a sexta, 11h30 às 15h\n👉 Venha almoçar com a gente!",
+      "caption_pending_ai": true
+    },
+    {
+      "date": "2026-12-22",
+      "weekday": "terca",
+      "slot": "story",
+      "items": [
+        {
+          "file": "157.mp4",
+          "type": "video",
+          "folder": "",
+          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
+          "source": "stories",
+          "category": "salgado"
+        },
+        {
+          "file": "120.mp4",
+          "type": "video",
+          "folder": "",
+          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
+          "source": "stories",
+          "category": "salada"
+        },
+        {
+          "file": "78.mp4",
+          "type": "video",
+          "folder": "",
+          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
+          "source": "stories",
+          "category": "doce"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "weekday": "terca",
+      "slot": "feed",
+      "items": [
+        {
+          "file": "IMG_7313.HEIC",
+          "folder": "2026/Outubro 26",
+          "category": "prato_salgado"
+        },
+        {
+          "file": "IMG_7298.HEIC",
+          "folder": "2026/Outubro 26",
+          "category": "prato_salgado"
+        },
+        {
+          "file": "IMG_0447.HEIC",
+          "folder": "2026/Abril 26",
+          "category": "salada"
+        },
+        {
+          "file": "IMG_7380.HEIC",
+          "folder": "2026/Outubro 26",
+          "category": "doce"
+        },
+        {
+          "file": "IMG_7417.HEIC",
+          "folder": "2026/Outubro 26",
+          "category": "ambiente"
+        }
+      ],
+      "caption_text": "Sabor que não erra, direto da nossa pista pro seu prato. Bora matar essa vontade?\n\n📍 Rua Bernardino de Campos, 201 — Brooklin/Campo Belo, SP\n⏰ Segunda a sexta, 11h30 às 15h\n👉 Venha almoçar com a gente!",
+      "caption_pending_ai": true
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "quarta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "QUARTA (2).mp4",
+          "type": "video",
+          "folder": "",
+          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
+          "source": "stories",
+          "category": "salgado"
+        },
+        {
+          "file": "BERNARDINO RESTAURANTE (2).png",
+          "type": "image",
+          "folder": "",
+          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
+          "source": "stories",
+          "category": "salada"
+        },
+        {
+          "file": "51.mp4",
+          "type": "video",
+          "folder": "",
+          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
+          "source": "stories",
+          "category": "doce"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "weekday": "quinta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "BERNARDINO RESTAURANTEgg.png",
+          "type": "image",
+          "folder": "",
+          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
+          "source": "stories",
+          "category": "salgado"
+        },
+        {
+          "file": "92.mp4",
+          "type": "video",
+          "folder": "",
+          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
+          "source": "stories",
+          "category": "salada"
+        },
+        {
+          "file": "144.mp4",
+          "type": "video",
+          "folder": "",
+          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
+          "source": "stories",
+          "category": "doce"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "weekday": "quinta",
+      "slot": "feed",
+      "items": [
+        {
+          "file": "IMG_0381.HEIC",
+          "folder": "2026/Abril 26",
+          "category": "prato_salgado"
+        },
+        {
+          "file": "IMG_7340.HEIC",
+          "folder": "2026/Outubro 26",
+          "category": "prato_salgado"
+        },
+        {
+          "file": "IMG_7334.HEIC",
+          "folder": "2026/Outubro 26",
+          "category": "salada"
+        },
+        {
+          "file": "IMG_0377.HEIC",
+          "folder": "2026/Abril 26",
+          "category": "doce"
+        },
+        {
+          "file": "IMG_7415.HEIC",
+          "folder": "2026/Outubro 26",
+          "category": "ambiente"
+        }
+      ],
+      "caption_text": "Sabor que não erra, direto da nossa pista pro seu prato. Bora matar essa vontade?\n\n📍 Rua Bernardino de Campos, 201 — Brooklin/Campo Belo, SP\n⏰ Segunda a sexta, 11h30 às 15h\n👉 Venha almoçar com a gente!",
+      "caption_pending_ai": true
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "sexta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "212.mp4",
+          "type": "video",
+          "folder": "",
+          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
+          "source": "stories",
+          "category": "salgado"
+        },
+        {
+          "file": "251.mp4",
+          "type": "video",
+          "folder": "",
+          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
+          "source": "stories",
+          "category": "salada"
+        },
+        {
+          "file": "83.mp4",
+          "type": "video",
+          "folder": "",
+          "drive_folder_id": "12QI4iiRgecbxTZDcV-JllYHu6CBguG9c",
+          "source": "stories",
+          "category": "doce"
+        }
+      ]
+    }
+  ]
+}
