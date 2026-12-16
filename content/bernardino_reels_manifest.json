@@ -1537,8 +1537,8 @@
       "file": "Bernardino - edit pista doce.mp4",
       "type": "video",
       "folder": "Outubro 26",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:17:20",
       "duration_seconds": 23.15,
       "audio_mean_db": -9.3,
       "drive_folder_id": "1Q6ZiMrXOhpgt73VUwdXhJMMO8ISjepg4"
