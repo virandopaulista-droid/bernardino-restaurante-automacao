@@ -3352,8 +3352,8 @@
       "type": "image",
       "folder": "2026/Abril 26",
       "category": "ambiente",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:17:20",
       "description": "Salao do Bernardino"
     },
     {
@@ -3738,8 +3738,8 @@
       "type": "image",
       "folder": "2026/Abril 26",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:17:20",
       "description": "Cogumelos salteados e penne colorido"
     },
     {
@@ -3913,8 +3913,8 @@
       "type": "image",
       "folder": "2026/Abril 26",
       "category": "ambiente",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:17:20",
       "description": "Salao amplo e claro do Bernardino"
     },
     {
@@ -12285,8 +12285,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:17:20",
       "description": "Bifes ao molho com salsinha picada",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -12708,8 +12708,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "salada",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:17:20",
       "description": "Tabule com pepino, tomate e cheiro-verde",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -12846,8 +12846,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "salada",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:17:20",
       "description": "Bar de saladas com tabule, vinagrete, beterraba e molhos",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -12984,8 +12984,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:17:20",
       "description": "Carne seca desfiada com abobora",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -13148,8 +13148,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "doce",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:17:20",
       "description": "Pave com lascas de amendoa",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -13312,8 +13312,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "doce",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:17:20",
       "description": "Mesa de sobremesas com pave de uva, banana e doce de leite",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -13764,8 +13764,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:17:20",
       "description": "Torta salgada de espinafre com pimenta biquinho",
       "added_at": "2026-12-03T11:27:05"
     },
