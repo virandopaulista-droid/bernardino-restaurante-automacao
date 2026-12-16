@@ -3361,8 +3361,8 @@
       "type": "image",
       "folder": "2026/Abril 26",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:15:23",
       "description": "Barquetes de patê no bar frio"
     },
     {
@@ -3478,8 +3478,8 @@
       "type": "image",
       "folder": "2026/Abril 26",
       "category": "salada",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:15:23",
       "description": "Bar de saladas com feijao-fradinho, milho e folhas"
     },
     {
@@ -3562,8 +3562,8 @@
       "type": "image",
       "folder": "2026/Abril 26",
       "category": "doce",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:15:23",
       "description": "Potinhos de mousse de chocolate com granulado"
     },
     {
@@ -12518,8 +12518,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:15:23",
       "description": "Lasanha gratinada com queijo dourado",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -12649,8 +12649,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:15:23",
       "description": "Batata-doce assada, cenoura salteada e pure na pista quente",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -12823,8 +12823,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "salada",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:15:23",
       "description": "Bar de saladas com tabule, vinagrete, beterraba e molhos",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -12869,8 +12869,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "prato_salgado",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:15:23",
       "description": "Pasteis sequinhos na pista quente",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -13112,8 +13112,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "doce",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:15:23",
       "description": "Pave de morango com chantilly e hortela",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -13420,8 +13420,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "ambiente",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:15:23",
       "description": "Ilha de sobremesas com a lousa Felicidade do Bernardino",
       "added_at": "2026-12-03T11:27:05"
     },
@@ -13443,8 +13443,8 @@
       "type": "image",
       "folder": "2026/Outubro 26",
       "category": "ambiente",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-16T18:15:23",
       "description": "Ilha de sobremesas com a lousa Felicidade do Bernardino",
       "added_at": "2026-12-03T11:27:05"
     },
