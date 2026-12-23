@@ -200,7 +200,8 @@
           "source": "stories",
           "category": "doce"
         }
-      ]
+      ],
+      "skipped": true
     },
     {
       "date": "2026-12-24",
